@@ -42,13 +42,20 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.className} bg-slate-50/70 dark:bg-slate-950/80 text-slate-900 dark:text-slate-100 antialiased transition-colors duration-200`}
+        className={`${inter.className} bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 antialiased transition-colors duration-200`}
       >
-        {/* Lively Moving Ambient Background */}
-        <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none bg-lively-grid">
-          <div className="absolute top-6 left-4 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-emerald-400/35 dark:bg-emerald-500/25 blur-3xl animate-orb-1" />
-          <div className="absolute top-1/3 right-4 w-80 h-80 sm:w-[26rem] sm:h-[26rem] rounded-full bg-amber-300/35 dark:bg-amber-400/20 blur-3xl animate-orb-2" />
-          <div className="absolute bottom-10 left-1/4 w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-teal-400/30 dark:bg-teal-400/20 blur-3xl animate-orb-3" />
+        {/* Centered Find It Logo Watermark Background */}
+        <div className="fixed inset-0 -z-10 flex items-center justify-center pointer-events-none select-none overflow-hidden">
+          <div className="flex flex-col items-center gap-3 opacity-[0.07] dark:opacity-[0.06]">
+            <img
+              src="/icon.svg"
+              alt=""
+              className="w-44 h-44 sm:w-56 sm:h-56 rounded-3xl"
+            />
+            <span className="font-extrabold text-4xl sm:text-5xl tracking-tight text-slate-900 dark:text-white">
+              Find <span className="text-emerald-600 dark:text-emerald-400">It</span>
+            </span>
+          </div>
         </div>
         {children}
       </body>
